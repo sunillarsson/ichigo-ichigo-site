@@ -17,7 +17,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--round);
 .brand .jp{font-family:var(--mincho);color:var(--brand);margin-left:.4em;font-weight:400}
 .bar a.home{color:var(--muted);text-decoration:none;font-size:.9rem}
 .bar a.home:hover{color:var(--ink)}
-main{padding:48px 0 72px}
+main.wrap{padding-top:48px;padding-bottom:72px}
 h1{font-size:2rem;margin:0 0 .15em}
 .updated{color:var(--muted);font-size:.9rem;margin:0 0 2em}
 h2{font-size:1.12rem;margin:1.9em 0 .35em}
@@ -36,7 +36,7 @@ a{color:var(--brand)}
 
 <main class="wrap">
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: 18 August 2026</p>
+  <p class="updated">Last updated: 23 December 2026</p>
 
   <p class="lead">Ichigo Ichigo is a handwriting-practice app for iPad and iPhone,
   built to work entirely on your device.</p>
@@ -49,15 +49,16 @@ a{color:var(--brand)}
   <h2>What stays on your device</h2>
   <p>Everything you create — your handwriting, notebooks, notes, decks, practice
   history, and review schedule — is stored only on your device. We operate no
-  servers and receive none of it. (A future iCloud sync option will use your own
-  private iCloud, managed by Apple; even then, your data would move only between
-  your devices and we would never see it.)</p>
+  servers and receive none of it.</p>
+  <p>The app also keeps daily backup copies in its own folder in the Files app.
+  Like any app's files, they are included in your device's own backup if you use
+  iCloud Backup or back up to a computer; that is between you and Apple.</p>
 
   <h2>WaniKani (optional)</h2>
   <p>If you choose to connect a WaniKani account, the app talks <b>directly</b> to
   WaniKani's API using the personal access token you provide, only to read the
   kanji, levels, and mnemonics from your own WaniKani account. That token is
-  stored in your device's Keychain and is sent only to WaniKani
+  stored in your device's Keychain, stays on that device, and is sent only to WaniKani
   (<a href="https://www.wanikani.com">wanikani.com</a>). Nothing about your
   practice is sent to them, and we are not affiliated with WaniKani. You can
   disconnect at any time in Settings.</p>
@@ -67,9 +68,11 @@ a{color:var(--brand)}
   <b>on your device</b>. Nothing is sent to a server to produce them.</p>
 
   <h2>Data deletion</h2>
-  <p>Because your data lives only on your device, deleting the app removes it. You
-  can also export a backup of, or reset, your data from within the app at any
-  time.</p>
+  <p>Because your data lives only on your device, deleting the app removes it. If
+  you connected WaniKani, tap Disconnect in Settings first: iOS can keep a
+  Keychain item after its app is deleted (the app clears a leftover token the next
+  time it is installed). You can export a backup of everything from Settings at
+  any time.</p>
 
   <h2>Children</h2>
   <p>The app is suitable for all ages, collects no data, and shows no ads.</p>
